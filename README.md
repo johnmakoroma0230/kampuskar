@@ -2,7 +2,7 @@
 
 **Safe, fair rides for campus life.** KampusKar is a Flutter mobile app that connects students, lecturers and staff with verified kekeh, taxi and private-car drivers. The pilot runs at Limkokwing University of Creative Technology, Sierra Leone. Passengers see the fare before they ride, and every trip is recorded with the driver's details. Shared "board and go" departures after classes let passengers split the fare.
 
-> COMM 231 / PROG 202 group project: BSEM Group 8, Limkokwing University, Sierra Leone.
+BSEM Group 8, Limkokwing University, Sierra Leone.
 
 ---
 
@@ -21,46 +21,7 @@
 | Drivers | Driver application (licence, expiry, vehicle, plate, supply model), approval status, online switch, earnings, 5% commission owed |
 | Coordinator | Admin dashboard with KPIs, driver approval or suspension, and complaint resolution |
 
-## Screens (19)
 
-| # | Screen | File |
-|---|---|---|
-| 1 | Splash | `lib/screens/onboarding/splash_screen.dart` |
-| 2 | Onboarding (3 pages) | `lib/screens/onboarding/onboarding_screen.dart` |
-| 3 | Login | `lib/screens/auth/login_screen.dart` |
-| 4 | Create account | `lib/screens/auth/register_screen.dart` |
-| 5 | Reset password | `lib/screens/auth/forgot_password_screen.dart` |
-| 6 | Home (passenger) | `lib/screens/home/home_screen.dart` |
-| 7 | Book a ride | `lib/screens/booking/book_ride_screen.dart` |
-| 8 | Confirm ride | `lib/screens/booking/confirm_ride_screen.dart` |
-| 9 | Trip tracking | `lib/screens/booking/trip_tracking_screen.dart` |
-| 10 | Rate trip | `lib/screens/booking/rate_trip_screen.dart` |
-| 11 | Trip history | `lib/screens/trips/trip_history_screen.dart` |
-| 12 | Trip details | `lib/screens/trips/trip_details_screen.dart` |
-| 13 | Board & go departures | `lib/screens/departures/departures_screen.dart` |
-| 14 | Report a problem | `lib/screens/support/report_problem_screen.dart` |
-| 15 | Profile | `lib/screens/profile/profile_screen.dart` |
-| 16 | Edit profile | `lib/screens/profile/edit_profile_screen.dart` |
-| 17 | Driver application | `lib/screens/driver/driver_registration_screen.dart` |
-| 18 | Driver dashboard | `lib/screens/driver/driver_dashboard_screen.dart` |
-| 19 | Coordinator dashboard (3 tabs) | `lib/screens/admin/admin_dashboard_screen.dart` |
-
-`MainShell` (`lib/screens/home/main_shell.dart`) holds the bottom navigation bar for the passenger area: Home, Trips, Departures and Profile.
-
-## Getting started
-
-Requirements: **Flutter 3.35 or newer** (Dart 3.9+), plus Android Studio or VS Code with an Android emulator or phone.
-
-```bash
-git clone https://github.com/<your-username>/kampuskar.git
-cd kampuskar
-
-# Generate the android/ios/web platform folders (keeps the existing lib/ and test/)
-flutter create --org com.kampuskar --project-name kampuskar .
-
-flutter pub get
-flutter run
-```
 
 ### Demo accounts
 
@@ -70,7 +31,7 @@ flutter run
 | Driver (approved) | 077 000 111 | driver123 |
 | Coordinator / admin | 088 000 999 | admin123 |
 
-You can also tap the **Demo accounts** chips on the login screen. On the Trip tracking screen, the **Simulate next stage (demo)** button moves a trip through its stages.
+
 
 ### Run tests
 
@@ -96,7 +57,6 @@ lib/
 ├── widgets/                   # Reusable widgets (see below)
 └── screens/                   # 19 screens grouped by feature
 test/                          # Unit and widget tests
-docs/screenshots/              # App screenshots
 ```
 
 ### Architecture
@@ -141,16 +101,6 @@ docs/screenshots/              # App screenshots
 | Edit profile | Name and email rules; emergency contact name and phone must be given together |
 | Driver application | Licence number format, expiry date not in the past, vehicle type, plate format (e.g. `AKD 214`), colour, supply model, consent |
 
-## Screenshots
-
-See [`docs/screenshots/`](docs/screenshots/).
-
-| | | |
-|---|---|---|
-| ![Splash](docs/screenshots/01_splash.png) | ![Onboarding](docs/screenshots/02_onboarding.png) | ![Login](docs/screenshots/03_login.png) |
-| ![Register](docs/screenshots/04_register_validation.png) | ![Home](docs/screenshots/06_home.png) | ![Book ride](docs/screenshots/07_book_ride.png) |
-| ![Confirm](docs/screenshots/08_confirm_ride.png) | ![Tracking](docs/screenshots/09_trip_tracking.png) | ![Rate](docs/screenshots/10_rate_trip.png) |
-| ![History](docs/screenshots/11_trip_history.png) | ![Departures](docs/screenshots/13_departures.png) | ![Driver](docs/screenshots/18_driver_dashboard.png) |
 
 ## Roadmap
 
@@ -161,4 +111,8 @@ See [`docs/screenshots/`](docs/screenshots/).
 
 ## Team: BSEM Group 8
 
-John M.A Koroma · Princess Saio Turay · Zainab M. Jalloh · Mohamed Alpha Dumbuya · Amadu B Bah
+John M.A Koroma 905006289
+ Princess Saio Turay 
+ Zainab M. Jalloh 
+ Mohamed Alpha Dumbuya 
+Amadu Borbor Bah
