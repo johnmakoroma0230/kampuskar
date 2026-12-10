@@ -113,6 +113,6 @@ test/                          # Unit and widget tests
 
 John M.A Koroma 905006289
  Princess Saio Turay 905006326
- Zainab M. Jalloh 
+ Zainab M. Jalloh 905006306
  Mohamed Alpha Dumbuya 
 Amadu Borboh Bah 905005866
